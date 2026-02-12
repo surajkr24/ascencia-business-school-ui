@@ -1,0 +1,86 @@
+html {
+  scroll-behavior: smooth;
+}
+
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ROOT VARIABLES */
+:root {
+  --primary: #0a1f44;
+  --accent: #c9a227;
+  --light-bg: #f8f9fc;
+  --text-dark: #222;
+}
+
+/* GLOBAL STYLES */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--text-dark);
+  background-color: white;
+  line-height: 1.6;
+}
+
+section {
+  padding: 100px 80px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+
+h1, h2, h3, h4 {
+  font-weight: 600;
+}
+
+h2 {
+  font-size: 34px;
+}
+
+p {
+  font-size: 15px;
+  color: #555;
+}
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeUp 0.8s ease forwards;
+}
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.primary-btn {
+  padding: 14px 35px;
+  border-radius: 40px;
+  border: none;
+  background: #c9a227;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.primary-btn:hover {
+  transform: translateY(-3px);
+}
+
+.secondary-btn {
+  padding: 14px 35px;
+  border-radius: 40px;
+  border: none;
+  background: white;
+  color: #0a1f44;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
